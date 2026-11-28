@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "release_id": "terminal-config5-2026.11.28.1",
+  "contract": "laravel-execution-v1",
+  "production_ready": false,
+  "acceptance_passed": false,
+  "published": false,
+  "legacy_acceptance_passed": true,
+  "release_status": "DEV-validation-only-not-published",
+  "source_layout": "per-artifact",
+  "runtime_mode": "dedicated",
+  "source_commit": "b700ad7ba66d9296f125f0bd09fa6726e990514b",
+  "artifacts": {
+    "inoc-node-terminal-v1dot1beta41": {
+      "path": "candidates/terminal-lifecycle-20261127/inoc-node-terminal-v1dot1beta41",
+      "sha256": "3993f507cce1b01e96b843c9f84b20189f538f809a73c4205c8ef519f30bb503",
+      "bytes": 129305792,
+      "source_commit": "8c72da66b4b48e07d0537b056c4c6c8a746d115b",
+      "package": {
+        "path": "candidates/terminal-lifecycle-20261127/inoc-node-terminal-v1dot1beta41.gz",
+        "format": "gzip",
+        "sha256": "681a661d340c2f3972ece28f3bb5c09eea405d1607d3b719c6041c11e2d8d3b9",
+        "bytes": 42557387
+      }
+    },
+    "inoc-config5": {
+      "path": "candidates/iosxr-exclusive-20261127/inoc-config5",
+      "sha256": "67f8f68e3f7823c499c989646050aa6bfc7fc04ce653a0c0b7cf50089889eb81",
+      "bytes": 21306304,
+      "source_commit": "b700ad7ba66d9296f125f0bd09fa6726e990514b",
+      "package": {
+        "path": "candidates/iosxr-exclusive-20261127/inoc-config5.gz",
+        "format": "gzip",
+        "sha256": "46e177c31cf75f62c27acfb414ff8fb446cad3cac70c5f05f36ebe3f7d16f221",
+        "bytes": 21029967
+      }
+    }
+  },
+  "validation": {
+    "status": "DEV-validated-offline",
+    "scope": "Laravel routes, both browser interfaces and updater rollback validated using synthetic HTTP/services; production page acceptance pending",
+    "legacy_acceptance_scope": "DEV compatibility of the paired package only; does not grant production acceptance",
+    "real_proxy_writes": false,
+    "client_messages": 0
+  },
+  "limits": [
+    "No fleet rollout authorized. No client notifications authorized.",
+    "Production publication requires completed DEV validation and an authorized maintenance window."
+  ]
+}
