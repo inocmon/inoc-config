@@ -218,13 +218,14 @@
         "laravel_commit": "bc8e74154130138161b3e1628ba09a436da107ba"
     },
     "remote_legacy_execution_release": {
-        "version": "terminal-config5-2026.11.28.1",
-        "production_ready": false,
-        "release_status": "DEV-validated-candidate-not-published",
-        "manifest": "remote-execution/terminal-config5-2026.11.28.1/manifest.json",
+        "version": "terminal-config5-2026.11.28.2",
+        "production_ready": true,
+        "release_status": "technically-qualified-awaiting-publication",
+        "manifest": "remote-execution/terminal-config5-2026.11.28.2/manifest.json",
         "source_layout": "per-artifact",
         "source_commit": "b700ad7ba66d9296f125f0bd09fa6726e990514b",
-        "laravel_commit": null
+        "laravel_commit": "a4f122c6c36e1ebd7225987f53109163e4d9cbf9",
+        "published": false
     },
     "maranet_administrative_executor": {
         "version": "v2026.11.01-maranet-executor.1",
