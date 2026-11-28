@@ -225,7 +225,7 @@
         "source_layout": "per-artifact",
         "source_commit": "b700ad7ba66d9296f125f0bd09fa6726e990514b",
         "laravel_commit": "a4f122c6c36e1ebd7225987f53109163e4d9cbf9",
-        "published": false
+        "published": true
     },
     "maranet_administrative_executor": {
         "version": "v2026.11.01-maranet-executor.1",

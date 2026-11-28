@@ -4,7 +4,7 @@
   "contract": "laravel-execution-v1",
   "production_ready": true,
   "acceptance_passed": true,
-  "published": false,
+  "published": true,
   "legacy_acceptance_passed": true,
   "release_status": "technically-qualified-awaiting-publication",
   "source_layout": "per-artifact",
