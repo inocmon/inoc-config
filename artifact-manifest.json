@@ -209,21 +209,21 @@
         "manifest": "administrative/v2026.10.28-mcp-rev9.1/manifest.json"
     },
     "remote_active_execution_release": {
-        "version": "active-terminal-config5-2026.12.05.1",
+        "version": "active-terminal-config5-2026.12.05.2",
         "production_ready": true,
         "published": true,
         "release_status": "operator-authorized-GNET-maintenance-release",
-        "manifest": "active-execution/terminal-config5-2026.12.05.1/manifest.json",
+        "manifest": "active-execution/terminal-config5-2026.12.05.2/manifest.json",
         "source_layout": "per-artifact",
         "source_commit": "03e4f8c79a7ccc529115a3ae08d0d3491e676d41",
         "laravel_base_commit": "a5dfba0c8fd0955430a5f0cf90f9c336e971a802"
     },
     "remote_legacy_execution_release": {
-        "version": "terminal-config5-2026.12.05.1",
+        "version": "terminal-config5-2026.12.05.2",
         "production_ready": true,
         "published": true,
         "release_status": "operator-authorized-GNET-maintenance-release",
-        "manifest": "remote-execution/terminal-config5-2026.12.05.1/manifest.json",
+        "manifest": "remote-execution/terminal-config5-2026.12.05.2/manifest.json",
         "source_layout": "per-artifact",
         "source_commit": "03e4f8c79a7ccc529115a3ae08d0d3491e676d41",
         "laravel_base_commit": "a5dfba0c8fd0955430a5f0cf90f9c336e971a802"
