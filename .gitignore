@@ -8,3 +8,9 @@ logs/*
 /active-execution/wn-config5-kex-2026.10.29.2/inoc-node-terminal-v1dot1beta39
 /active-execution/wn-config5-kex-2026.10.29.2/inoc-config5
 /active-execution/wn-config5-huawei-save-2026.10.30.1/inoc-config5
+
+/candidates/terminal-lifecycle-20261127/inoc-node-terminal-v1dot1beta41
+
+/remote-execution/terminal-config5-2026.12.05.1/inoc-config5
+
+/active-execution/native-gateway-2026.10.26.2/inoc-node-terminal-v1dot1beta39

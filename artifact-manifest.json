@@ -209,23 +209,24 @@
         "manifest": "administrative/v2026.10.28-mcp-rev9.1/manifest.json"
     },
     "remote_active_execution_release": {
-        "version": "wn-config5-kex-2026.10.29.2",
+        "version": "active-terminal-config5-2026.12.05.1",
         "production_ready": true,
-        "release_status": "accepted-for-controlled-WNTELECOM-pilot",
-        "manifest": "active-execution/wn-config5-kex-2026.10.29.2/manifest.json",
+        "published": true,
+        "release_status": "operator-authorized-GNET-maintenance-release",
+        "manifest": "active-execution/terminal-config5-2026.12.05.1/manifest.json",
         "source_layout": "per-artifact",
-        "source_commit": "8a175f510e0aa9507ab7e682eff355098f07f64d",
-        "laravel_commit": "bc8e74154130138161b3e1628ba09a436da107ba"
+        "source_commit": "03e4f8c79a7ccc529115a3ae08d0d3491e676d41",
+        "laravel_base_commit": "a5dfba0c8fd0955430a5f0cf90f9c336e971a802"
     },
     "remote_legacy_execution_release": {
-        "version": "terminal-config5-2026.11.28.2",
+        "version": "terminal-config5-2026.12.05.1",
         "production_ready": true,
-        "release_status": "technically-qualified-awaiting-publication",
-        "manifest": "remote-execution/terminal-config5-2026.11.28.2/manifest.json",
+        "published": true,
+        "release_status": "operator-authorized-GNET-maintenance-release",
+        "manifest": "remote-execution/terminal-config5-2026.12.05.1/manifest.json",
         "source_layout": "per-artifact",
-        "source_commit": "b700ad7ba66d9296f125f0bd09fa6726e990514b",
-        "laravel_commit": "a4f122c6c36e1ebd7225987f53109163e4d9cbf9",
-        "published": true
+        "source_commit": "03e4f8c79a7ccc529115a3ae08d0d3491e676d41",
+        "laravel_base_commit": "a5dfba0c8fd0955430a5f0cf90f9c336e971a802"
     },
     "maranet_administrative_executor": {
         "version": "v2026.11.01-maranet-executor.1",
@@ -236,5 +237,12 @@
         "source_tree_clean_at_build": true,
         "execution_contract": "administrative-batch-v1",
         "stop_on_error": true
+    },
+    "gnet_rollback_execution_release": {
+        "version": "native-gateway-2026.10.26.2",
+        "manifest": "active-execution/native-gateway-2026.10.26.2/manifest.json",
+        "manifest_sha256": "3f8de8fbf5f328e6b30441f1cdabf544638aff45eab694916c709c5b3c2a6fb8",
+        "purpose": "Exact original GNET executor pair, preserved for authorized rollback",
+        "artifact_origin_commit": "68330a1b28fb88d7c1b54db38f22d1af733c18b1"
     }
 }
