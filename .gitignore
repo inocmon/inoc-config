@@ -12,3 +12,5 @@ logs/*
 /candidates/terminal-lifecycle-20261127/inoc-node-terminal-v1dot1beta41
 
 /remote-execution/terminal-config5-2026.12.05.1/inoc-config5
+
+/active-execution/native-gateway-2026.10.26.2/inoc-node-terminal-v1dot1beta39
