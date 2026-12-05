@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "release_id": "terminal-config5-2026.12.05.1",
+  "contract": "laravel-execution-v1",
+  "production_ready": false,
+  "acceptance_passed": true,
+  "published": false,
+  "legacy_acceptance_passed": true,
+  "release_status": "DEV-qualified-awaiting-production-authorization",
+  "source_layout": "per-artifact",
+  "runtime_mode": "dedicated",
+  "source_commit": "03e4f8c79a7ccc529115a3ae08d0d3491e676d41",
+  "artifacts": {
+    "inoc-node-terminal-v1dot1beta41": {
+      "path": "candidates/terminal-lifecycle-20261127/inoc-node-terminal-v1dot1beta41",
+      "sha256": "3993f507cce1b01e96b843c9f84b20189f538f809a73c4205c8ef519f30bb503",
+      "bytes": 129305792,
+      "source_commit": "8c72da66b4b48e07d0537b056c4c6c8a746d115b",
+      "package": {
+        "path": "candidates/terminal-lifecycle-20261127/inoc-node-terminal-v1dot1beta41.gz",
+        "format": "gzip",
+        "sha256": "681a661d340c2f3972ece28f3bb5c09eea405d1607d3b719c6041c11e2d8d3b9",
+        "bytes": 42557387
+      }
+    },
+    "inoc-config5": {
+      "path": "remote-execution/terminal-config5-2026.12.05.1/inoc-config5",
+      "sha256": "effcb657c2d915a60c14c0b1e6a98fbc7d306c619fea605eb4f0d5692503d762",
+      "bytes": 29371448,
+      "source_commit": "03e4f8c79a7ccc529115a3ae08d0d3491e676d41",
+      "package": {
+        "path": "remote-execution/terminal-config5-2026.12.05.1/inoc-config5.gz",
+        "format": "gzip",
+        "sha256": "e82ec6278c226749915c453b20af9477da515fa09b741a638cf3465afc9ff727",
+        "bytes": 29066259
+      }
+    }
+  },
+  "validation": {
+    "status": "DEV-integrated-acceptance-passed",
+    "ci_run_id": 47480761435,
+    "source_commit": "03e4f8c79a7ccc529115a3ae08d0d3491e676d41",
+    "source_and_frozen_tests_passed": true,
+    "real_proxy_writes": false,
+    "production_publication_authorized": false,
+    "laravel_tests": 111,
+    "laravel_assertions": 1340,
+    "browser_campaign_scenarios": 8,
+    "browser_responsive_passed": true,
+    "loopback_activation_cases": 2,
+    "loopback_commands_completed": 52,
+    "package_integrity_passed": true
+  },
+  "limits": [
+    "Development candidate only. Production publication and proxy update await explicit operator authorization.",
+    "No real network configuration or automatic replay of unknown operations."
+  ],
+  "production_deployment_validated": false,
+  "config5_version": "v5-dev8",
+  "laravel_base_commit": "a5dfba0c8fd0955430a5f0cf90f9c336e971a802"
+}

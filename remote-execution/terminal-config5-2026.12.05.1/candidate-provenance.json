@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "source_commit": "03e4f8c79a7ccc529115a3ae08d0d3491e676d41",
+  "reference_application_source": "b700ad7ba66d9296f125f0bd09fa6726e990514b",
+  "production_ready": false,
+  "status": "passed",
+  "automatic_deploy": false,
+  "resource_limits": {
+    "build_memory_bytes": 3221225472,
+    "swap_bytes": 0,
+    "cpus": 2,
+    "pids": 128
+  },
+  "source_sha256": {
+    "inoc-config5.py": "9361372ab341235ad81c2fc954c48b9e7e2d6d51f3320cd3c32f6df6645bc6dc",
+    "inoc-config5.spec": "5ca6768972410c45d5718e81de18c3e3bbfc7fd21cd7ba9e005ef2e396188b84",
+    "fiberhome_session.py": "e5b10993fafc8e9f4512ff2ece711b4840b33bb57d1a8e4c3f2d3289c60e7c96",
+    "rev9_readonly_policy.json": "2881a6faff762ce8c0bece1d2609d15e226a09eb286e4ce1dcbea3cc14a95964"
+  },
+  "tests_network": "none",
+  "compatibility": [
+    {
+      "image": "docker.io/library/ubuntu@sha256:c664f8f86ed5a386b0a340d981b8f81714e21a8b9c73f658c4bea56aa179d54a",
+      "glibc": "2.31",
+      "contract_passed": true,
+      "scope": "startup/imports/contract; no real device"
+    },
+    {
+      "image": "docker.io/library/ubuntu@sha256:98510ac07bb4545e389be502a8918b385c018bfe4ceeb5ac7e0375c782268b04",
+      "glibc": "2.35",
+      "contract_passed": true,
+      "scope": "startup/imports/contract; no real device"
+    }
+  ],
+  "stage": "complete",
+  "stage_results": [
+    {
+      "stage": "fetch-native",
+      "timeout_seconds": 300,
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 1.418
+    },
+    {
+      "stage": "pull-image-0",
+      "timeout_seconds": 300,
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 37.666
+    },
+    {
+      "stage": "pull-image-1",
+      "timeout_seconds": 300,
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 2.119
+    },
+    {
+      "stage": "pull-image-2",
+      "timeout_seconds": 300,
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 2.169
+    },
+    {
+      "stage": "download-wheels",
+      "timeout_seconds": 300,
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 4.175
+    },
+    {
+      "stage": "build-tests",
+      "timeout_seconds": 2400,
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 772.486
+    },
+    {
+      "stage": "compat-0",
+      "timeout_seconds": 20,
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 0.774
+    },
+    {
+      "stage": "compat-1",
+      "timeout_seconds": 20,
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 0.774
+    }
+  ],
+  "artifact_sha256": "effcb657c2d915a60c14c0b1e6a98fbc7d306c619fea605eb4f0d5692503d762",
+  "builder_image": "quay.io/pypa/manylinux_2_28_x86_64@sha256:076b19ef6e698f28649fa817c49d14443201e01da85240e8e52f93e8daa49bff",
+  "requirements_sha256": "501fa1aa6be28ee91d58f9cac5b079c4bde03fe56a11128dbe380a868e345673",
+  "frozen_acceptance_passed": true,
+  "current_dev_health_validated": false,
+  "bit_reproducibility_verified": false
+}
