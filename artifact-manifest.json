@@ -244,5 +244,19 @@
         "manifest_sha256": "3f8de8fbf5f328e6b30441f1cdabf544638aff45eab694916c709c5b3c2a6fb8",
         "purpose": "Exact original GNET executor pair, preserved for authorized rollback",
         "artifact_origin_commit": "68330a1b28fb88d7c1b54db38f22d1af733c18b1"
-    }
+    },
+    "remote_active_rollback_releases": [
+        {
+            "version": "native-gateway-2026.10.26.4",
+            "manifest": "active-execution/native-gateway-2026.10.26.4/manifest.json",
+            "manifest_sha256": "dc3c1eb0789c748c0abbf13bb21d4c121d7cae754167da62ad6cf57971232e18",
+            "artifact_origin_commit": "9158fc88b0511c21f9e63a679c6cc690cef1225d"
+        },
+        {
+            "version": "wn-config5-huawei-save-2026.10.30.1",
+            "manifest": "active-execution/wn-config5-huawei-save-2026.10.30.1/manifest.json",
+            "manifest_sha256": "fc8487d35483837b5473faa5e1a9e739aa39847143f27311dd3ae6cdf0c1fe7d",
+            "artifact_origin_commit": "e573876789ec5e63e508a1a3ed44a33fbcf040ff"
+        }
+    ]
 }
