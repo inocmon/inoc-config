@@ -59,6 +59,15 @@
                 "sha256": "681a661d340c2f3972ece28f3bb5c09eea405d1607d3b719c6041c11e2d8d3b9",
                 "bytes": 42557387
             }
+        },
+        "topology-equipment-20261208": {
+            "version": "1.1beta42",
+            "production_ready": false,
+            "source_commit": "f4d5873a74aac54bd142474efed118ff3cda705c",
+            "path": "candidates/topology-equipment-20261208/inoc-node-terminal-v1dot1beta42.gz",
+            "package_sha256": "a76ee991d669d696c7d8201b42e9eec2381cf1dc140e31fa19cae274533a0263",
+            "sha256": "a5c463e0530c25f8a573c8cdd2892cc7015fbaf85bd0dbc708b1851591508ea3",
+            "manifest": "candidates/topology-equipment-20261208/manifest.json"
         }
     },
     "remote_config_proxy_logs": {
